@@ -5,6 +5,8 @@ description: PR title and body style. Use before creating a PR or modifying a PR
 
 If the repo has `.github/pull_request_template.md`, generate the PR description from it (PRs opened via the GitHub API or `gh pr create` bypass the template by default). Without a template, use a short summary, then a `## Context` section and a `## Testing` section.
 
+A stacked PR's body starts with its place in the stack and its parent, e.g. "Part 2 of 3, stacked on #41."
+
 ## Concision
 
 Keep the title and body as concise as possible. After drafting them, load the `jig:concise` skill and apply its rules to both. This skill still sets the structure and tone, and `jig:concise` tightens the wording within it.

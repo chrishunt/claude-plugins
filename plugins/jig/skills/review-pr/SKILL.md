@@ -59,3 +59,7 @@ Then only the sections that have something in them, with each item in exactly on
 - **Your call**: every other call from step 5 the user would notice or that left a possible problem in place, and each assumption they might not share. Give what you decided, why, and the alternative, so they can reverse it with one reply.
 
 If the fixes were large, offer one more round of this skill on the new head.
+
+### In a stack
+
+When this PR is part of a stack being built end to end, run any extra round instead of offering it, then hold the report for the stack's final report and continue to the next PR. Stop the stack and report now if there are **Problems**, or a **Changed from the plan** item that later PRs would build on, so the user can reverse it before more code depends on it.
