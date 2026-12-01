@@ -25,6 +25,7 @@ Keep it as short as the change allows: a few lines for a small fix, a page for a
 
 - **Goal:** what changes for the user, in one or two sentences.
 - **Approach:** how it will work, and the files or pieces it touches.
+- **PRs:** when the change is too big for one review, the stack of PRs in order, one line each on what it covers.
 - **Current practice:** what you checked, what you found, and source links; or one line saying why no research was needed.
 - **Decisions:** any choice the user should make, each with your recommendation.
 - **Not doing:** anything nearby you are deliberately leaving out.
@@ -34,7 +35,7 @@ End by asking whether they're ready for you to start. Then stop and wait.
 ## 5. Build only after a clear yes
 
 - Feedback means revise and share again, not start.
-- Approval covers that design. If the work turns out to need something materially different, stop and check back before going on.
+- Approval covers that design, including every PR in its stack. If the work turns out to need something materially different, stop and check back before going on.
 - Once confirmed, continue with `jig:start-work`.
 
 Skip this only when the user says to go ahead without a design ("just do it", "no need to check").

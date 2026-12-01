@@ -12,7 +12,7 @@ Branches start with a prefix: the one the user's instructions give, otherwise th
 
 ## 1. Check for existing work
 
-Fetch, then look for your local and remote branches, worktrees, and open PRs that may already cover this change. If one does, ask the user whether to reuse it. Never quietly create a near-duplicate.
+Fetch, then look for your local and remote branches, worktrees, and open PRs that may already cover this change. If one does, ask the user whether to reuse it. Never quietly create a near-duplicate. When building the next PR of an approved stack, the earlier PRs in it are its parents, not duplicates; don't ask about them.
 
 To reuse one, enter its worktree with EnterWorktree `path`, or give the branch a worktree with `git worktree add '<main-checkout>/.claude/worktrees/<summary>' '<branch>'` and enter that. If `git rev-parse --abbrev-ref --symbolic-full-name @{u}` then names the default branch or the parent PR's branch, run `git branch --unset-upstream`, for the reason in step 3.
 
