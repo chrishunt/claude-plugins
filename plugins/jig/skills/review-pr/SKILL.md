@@ -62,4 +62,4 @@ If the fixes were large, offer one more round of this skill on the new head.
 
 ### In a stack
 
-When this PR is part of a stack being built end to end, run one extra round instead of offering it, and no more after that. Then hold the report for the stack's final report and continue to the next PR. Stop the stack and report now if there are **Problems**, or if a **Changed from the plan** item, or a security or data-safety problem left in place, is something later PRs would build on, so the user can reverse it before more code depends on it.
+When this PR is part of a stack being built end to end, run one extra round instead of offering it, and no more after that. Then hold the report for the stack's final report and continue to the next PR. Stop the stack and report now only for **Problems**, a security or data-safety problem left in place that later PRs would build on, or a high-impact **Changed from the plan** item. High impact means it changes what users see or how data is stored, and later PRs would build on it, so reversing it after them would mean redoing their work. Most departures aren't: weigh each one, and leave the rest for the final report.
