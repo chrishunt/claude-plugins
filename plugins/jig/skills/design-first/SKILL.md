@@ -35,7 +35,7 @@ End by asking whether they're ready for you to start. Then stop and wait.
 ## 5. Build only after a clear yes
 
 - Feedback means revise and share again, not start.
-- Approval covers that design, including every PR in its stack, and every step to an open, reviewed PR: committing, pushing, opening it, and `jig:review-pr`. Don't stop to ask before any of them. If the work turns out to need something materially different, stop and check back before going on.
+- Approval covers that design, including every PR in its stack. If the work turns out to need something materially different, stop and check back before going on.
 - Once confirmed, continue with `jig:start-work`.
 
 Skip this only when the user says to go ahead without a design ("just do it", "no need to check").

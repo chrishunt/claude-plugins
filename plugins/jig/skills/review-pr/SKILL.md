@@ -11,7 +11,7 @@ The point is fresh eyes. The reviewers must not inherit this session's context, 
 ## 1. Pin down the PR
 
 - The argument, or the current branch's PR.
-- The working tree must be clean and the branch pushed (`git status`, `git log @{u}..`), so the reviewer reads exactly what's on the PR. If not, stop and ask the user whether to commit and push first.
+- The working tree must be clean and the branch pushed (`git status`, `git log @{u}..`), so the reviewer reads exactly what's on the PR. If not, and the leftover changes are work an approved design covers, commit them with `jig:commit` and push. Otherwise stop and ask the user whether to commit and push first.
 - Note the absolute path of the checkout (the worktree, if the session is in one).
 
 ## 2. Review with fresh agents, one per lens
@@ -20,7 +20,7 @@ Spawn one `jig:pr-reviewer` per lens, all in one message so they run in parallel
 
 > Review pull request #<n> in <owner/repo> through the <lens> lens. The checkout is at <absolute path>, on branch <head>, based on <base>.
 
-If every reviewer returns `Findings: 0`, tell the user in one line and stop.
+If every reviewer returns `Findings: 0`, skip to step 7.
 
 ## 3. Merge the findings
 
@@ -62,4 +62,4 @@ If the fixes were large, offer one more round of this skill on the new head.
 
 ### In a stack
 
-When this PR is part of a stack being built end to end, run any extra round instead of offering it, then hold the report for the stack's final report and continue to the next PR. Stop the stack and report now if there are **Problems**, or a **Changed from the plan** item that later PRs would build on, so the user can reverse it before more code depends on it.
+When this PR is part of a stack being built end to end, run one extra round instead of offering it, and no more after that. Then hold the report for the stack's final report and continue to the next PR. Stop the stack and report now if there are **Problems**, or if a **Changed from the plan** item, or a security or data-safety problem left in place, is something later PRs would build on, so the user can reverse it before more code depends on it.
